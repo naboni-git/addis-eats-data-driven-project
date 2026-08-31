@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Addis Eats - Ethiopian Cuisine Delivery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header with Cart Trigger -->
+    <header>
+      <div class="brand">
+        <span class="logo-emoji">🇪🇹</span>
+        <h1>Addis Eats</h1>
+      </div>
+      <button class="cart-trigger" id="cart-btn">
+        🛒 Cart (<span id="cart-count">0</span>)
+      </button>
+    </header>
+
+    <main class="container">
+      <!-- Category Filter Buttons (Used for Event Delegation) -->
+      <section class="categories" id="categories-container">
+        <button class="cat-btn active" data-category="All">All Dishes</button>
+        <button class="cat-btn" data-category="Main">Main Dishes</button>
+        <button class="cat-btn" data-category="Vegetarian">Vegetarian</button>
+        <button class="cat-btn" data-category="Breakfast">Breakfast</button>
+        <button class="cat-btn" data-category="Side">Sides</button>
+      </section>
+
+      <!-- Menu Grid Container (Populated dynamically by JS) -->
+      <section class="menu-grid" id="menu-grid">
+        <!-- Dishes loaded dynamically via app.js -->
+      </section>
+    </main>
+
+    <!-- Dark Backdrop Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Slide-out Cart Drawer -->
+    <aside class="cart-drawer" id="cart-drawer">
+      <div class="cart-header">
+        <h3>Your Order</h3>
+        <button class="close-cart" id="close-cart">&times;</button>
+      </div>
+
+      <!-- Dynamic Cart Items Container -->
+      <div class="cart-items" id="cart-items">
+        <!-- Cart items inserted by app.js -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total:</span>
+          <span id="cart-total">0 ETB</span>
+        </div>
+        <button class="checkout-btn" id="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>
